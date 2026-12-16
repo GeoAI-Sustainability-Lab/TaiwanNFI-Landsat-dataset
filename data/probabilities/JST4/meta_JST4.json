@@ -1,0 +1,31 @@
+{
+ "name": "JST4",
+ "fs": "JST",
+ "clf": "rf",
+ "features": [
+  "ndvi_h3_c0",
+  "ndvi_h3_amp",
+  "ndvi_h3_ph",
+  "ndmi_h3_c0",
+  "ndmi_h3_amp",
+  "ndmi_h3_ph",
+  "nbr_h3_c0",
+  "nbr_h3_amp",
+  "nbr_h3_ph",
+  "ndvi_p10",
+  "ndvi_p90",
+  "ndmi_p10",
+  "ndmi_p90",
+  "nbr_p10",
+  "nbr_p90",
+  "elev",
+  "slope",
+  "northness"
+ ],
+ "classes": [
+  "CON",
+  "BRD",
+  "BAM",
+  "NF"
+ ]
+}
