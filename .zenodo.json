@@ -1,0 +1,34 @@
+{
+  "title": "TaiwanNFI-Landsat dataset: annual Landsat class probabilities at the grid points of Taiwan's third national forest inventory, 1986–2025",
+  "upload_type": "dataset",
+  "description": "<p>Annual probabilities of conifer, broadleaf, bamboo and non-forest, 1986–2025, at the 288,092 photo-interpretation grid points of Taiwan's third national forest inventory (NFI3), estimated from Landsat 4, 5, 7, 8 and 9 Collection 2 Level-2 surface reflectance with three classifier designs (terrain-corrected spectral, uncorrected spectral and harmonic–terrain). The dataset also gives the NFI3 and fourth-inventory (NFI4) classes of the points, the event-based landslide catalog records of the points, the Landsat scene list, the sensor harmonization tables, the logs of the terrain-illumination correction, and annual Landsat composites of four 3 km × 3 km cells.</p><p>The dataset is built on public data that the author did not produce: Landsat Collection 2 Level-2 data of the U.S. Geological Survey (read through the Microsoft Planetary Computer), the NFI3 photo-interpretation points (public map service MA_Map0210) and the NFI4 forest-type distribution map of the Forestry and Nature Conservation Agency, the event-based landslide catalogs of the Agency of Rural Development and Soil and Water Conservation, and the 20 m grid digital terrain model of the Ministry of the Interior, Taiwan. README.md lists each source, its provider, the files that use it and its terms.</p>",
+  "creators": [
+    {
+      "name": "Hsu, Yu-Chun",
+      "affiliation": "Department of Forestry, National Chung Hsing University",
+      "orcid": "0000-0002-6616-6906"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "national forest inventory",
+    "Landsat time series",
+    "forest type",
+    "Taiwan",
+    "terrain correction",
+    "bamboo"
+  ],
+  "references": [
+    "Earth Resources Observation and Science (EROS) Center (2020). Landsat 4-5 Thematic Mapper Level-2, Collection 2. U.S. Geological Survey. https://doi.org/10.5066/P9IAXOVV",
+    "Earth Resources Observation and Science (EROS) Center (2020). Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2. U.S. Geological Survey. https://doi.org/10.5066/P9C7I13B",
+    "Earth Resources Observation and Science (EROS) Center (2020). Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2. U.S. Geological Survey. https://doi.org/10.5066/P9OGBGM6",
+    "Forestry and Nature Conservation Agency, Ministry of Agriculture. Photo sample points of the Third Forest Resources and Land Use Inventory in Taiwan (第三次森林資源調查照片樣點位置圖), layer 1 of map service MA_Map0210. https://gis.forest.gov.tw/arcgis/rest/services/MA_Map0210/MapServer (accessed 11 November 2026)",
+    "Forestry and Nature Conservation Agency, Ministry of Agriculture. Forest-type distribution map of the Fourth National Forest Resources Inventory (第四次森林資源調查全島森林林型分布圖). Government Open Data Platform, dataset 57873, Open Government Data License, version 1.0. https://data.gov.tw/dataset/57873",
+    "Agency of Rural Development and Soil and Water Conservation, Ministry of Agriculture. Event-based landslide catalogs (事件型崩塌目錄), 2004–2025, one dataset per year. Government Open Data Platform (2025: dataset 177455), Open Government Data License, version 1.0. https://data.gov.tw/dataset/177455",
+    "Department of Land Administration, Ministry of the Interior. 20 m grid digital terrain model (內政部20公尺網格數值地形模型資料). Government Open Data Platform, dataset 35430, Open Government Data License, version 1.0. https://data.gov.tw/dataset/35430"
+  ],
+  "notes": "The class probabilities, composites, tables and scripts produced for this dataset are licensed under CC BY 4.0. The point coordinates, the inventory classes and the landslide records are taken or derived from the source data listed under References and remain under the terms of their providers."
+}
