@@ -78,7 +78,9 @@ The class probabilities, composites, tables and scripts produced for this datase
 
 ## Citation
 
-Please cite the dataset as given in [`CITATION.cff`](CITATION.cff).
+Hsu, Y.-C. (2026). TaiwanNFI-Landsat dataset: annual Landsat class probabilities at the grid points of Taiwan's third national forest inventory, 1986–2025 (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25295803
+
+This DOI is that of version 1.0.0; https://doi.org/10.5281/zenodo.25295802 resolves to the latest version. `CITATION.cff` holds the same citation data, which GitHub shows under "Cite this repository".
 
 ## Contact
 

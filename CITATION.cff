@@ -9,6 +9,15 @@ authors:
     email: bigq@nchu.edu.tw
     orcid: "https://orcid.org/0000-0002-6616-6906"
 version: 1.0.0
+doi: 10.5281/zenodo.25295803
+url: "https://doi.org/10.5281/zenodo.25295803"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25295803
+    description: "Version 1.0.0"
+  - type: doi
+    value: 10.5281/zenodo.25295802
+    description: "All versions"
 license: CC-BY-4.0
 repository-code: "https://github.com/GeoAI-Sustainability-Lab/TaiwanNFI-Landsat-dataset"
 date-released: "2026-12-16"

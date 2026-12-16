@@ -78,7 +78,9 @@ print(d.groupby('nfi4_class')[['p_CON', 'p_BRD', 'p_BAM', 'p_NF']].mean().round(
 
 ## 引用
 
-請依 [`CITATION.cff`](CITATION.cff) 引用本資料集。
+Hsu, Y.-C. (2026). TaiwanNFI-Landsat dataset: annual Landsat class probabilities at the grid points of Taiwan's third national forest inventory, 1986–2025 (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25295803
+
+這是 1.0.0 版的 DOI；https://doi.org/10.5281/zenodo.25295802 指向最新版本。`CITATION.cff` 有相同的引用資料，GitHub 顯示在「Cite this repository」。
 
 ## 聯絡
 
