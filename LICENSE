@@ -1,0 +1,16 @@
+TaiwanNFI-Landsat dataset
+Copyright (c) 2026 Yu-Chun Hsu (許鈺群), Department of Forestry, National Chung Hsing University
+
+The class probabilities, composites, tables and scripts produced for this dataset are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+You are free to share and adapt the material for any purpose, provided that you give appropriate credit, provide a link
+to the license and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The point coordinates, the inventory classes and the landslide records are taken or derived from public data of other
+providers (the Forestry and Nature Conservation Agency and the Agency of Rural Development and Soil and Water Conservation,
+Ministry of Agriculture, Taiwan), and the probabilities and composites are computed from Landsat data of the U.S. Geological
+Survey and the terrain model of the Ministry of the Interior, Taiwan. These source data remain under the terms of their
+providers, listed in README.md under "Source data".

@@ -1,0 +1,70 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, and credit the providers of the source data listed under references."
+type: dataset
+title: "TaiwanNFI-Landsat dataset: annual Landsat class probabilities at the grid points of Taiwan's third national forest inventory, 1986–2025"
+authors:
+  - family-names: Hsu
+    given-names: Yu-Chun
+    affiliation: "Department of Forestry, National Chung Hsing University; Smart Sustainable New Agriculture Research Center (SMARTer)"
+    email: bigq@nchu.edu.tw
+    orcid: "https://orcid.org/0000-0002-6616-6906"
+version: 1.0.0
+license: CC-BY-4.0
+repository-code: "https://github.com/GeoAI-Sustainability-Lab/TaiwanNFI-Landsat-dataset"
+date-released: "2026-12-16"
+keywords:
+  - national forest inventory
+  - Landsat time series
+  - forest type
+  - Taiwan
+  - terrain correction
+  - bamboo
+references:
+  - type: data
+    title: "Landsat 4-5 Thematic Mapper Level-2, Collection 2"
+    authors:
+      - name: "Earth Resources Observation and Science (EROS) Center"
+    publisher:
+      name: "U.S. Geological Survey"
+    year: 2020
+    doi: 10.5066/P9IAXOVV
+  - type: data
+    title: "Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2"
+    authors:
+      - name: "Earth Resources Observation and Science (EROS) Center"
+    publisher:
+      name: "U.S. Geological Survey"
+    year: 2020
+    doi: 10.5066/P9C7I13B
+  - type: data
+    title: "Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2"
+    authors:
+      - name: "Earth Resources Observation and Science (EROS) Center"
+    publisher:
+      name: "U.S. Geological Survey"
+    year: 2020
+    doi: 10.5066/P9OGBGM6
+  - type: data
+    title: "Photo sample points of the Third Forest Resources and Land Use Inventory in Taiwan (第三次森林資源調查照片樣點位置圖), layer 1 of map service MA_Map0210"
+    authors:
+      - name: "Forestry and Nature Conservation Agency, Ministry of Agriculture"
+    url: "https://gis.forest.gov.tw/arcgis/rest/services/MA_Map0210/MapServer"
+    date-accessed: "2026-11-11"
+  - type: data
+    title: "Forest-type distribution map of the Fourth National Forest Resources Inventory (第四次森林資源調查全島森林林型分布圖)"
+    authors:
+      - name: "Forestry and Nature Conservation Agency, Ministry of Agriculture"
+    url: "https://data.gov.tw/dataset/57873"
+    notes: "Open Government Data License, version 1.0 (https://data.gov.tw/license)"
+  - type: data
+    title: "Event-based landslide catalogs (事件型崩塌目錄), 2004–2025"
+    authors:
+      - name: "Agency of Rural Development and Soil and Water Conservation, Ministry of Agriculture"
+    url: "https://data.gov.tw/dataset/177455"
+    notes: "Open Government Data License, version 1.0 (https://data.gov.tw/license)"
+  - type: data
+    title: "20 m grid digital terrain model (內政部20公尺網格數值地形模型資料)"
+    authors:
+      - name: "Department of Land Administration, Ministry of the Interior"
+    url: "https://data.gov.tw/dataset/35430"
+    notes: "Open Government Data License, version 1.0 (https://data.gov.tw/license)"
