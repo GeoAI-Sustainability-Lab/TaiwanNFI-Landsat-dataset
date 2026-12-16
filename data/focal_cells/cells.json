@@ -1,0 +1,80 @@
+{
+ "pingtung_plain": {
+  "cell_index": [
+   69,
+   830
+  ],
+  "epsg": 3826,
+  "extent_m": [
+   207000,
+   2490000,
+   210000,
+   2493000
+  ],
+  "pixel_m": 30,
+  "theme": "afforest",
+  "path_rows": [
+   "118/044",
+   "117/044",
+   "117/045"
+  ]
+ },
+ "taitung_mountains": {
+  "cell_index": [
+   77,
+   834
+  ],
+  "epsg": 3826,
+  "extent_m": [
+   231000,
+   2502000,
+   234000,
+   2505000
+  ],
+  "pixel_m": 30,
+  "theme": "landslide",
+  "path_rows": [
+   "117/044"
+  ]
+ },
+ "yunlin": {
+  "cell_index": [
+   68,
+   871
+  ],
+  "epsg": 3826,
+  "extent_m": [
+   204000,
+   2613000,
+   207000,
+   2616000
+  ],
+  "pixel_m": 30,
+  "theme": "bamboo",
+  "path_rows": [
+   "118/043",
+   "118/044",
+   "117/043",
+   "117/044"
+  ]
+ },
+ "hsinchu_mountains": {
+  "cell_index": [
+   88,
+   905
+  ],
+  "epsg": 3826,
+  "extent_m": [
+   264000,
+   2715000,
+   267000,
+   2718000
+  ],
+  "pixel_m": 30,
+  "theme": "harvest",
+  "path_rows": [
+   "118/043",
+   "117/043"
+  ]
+ }
+}
